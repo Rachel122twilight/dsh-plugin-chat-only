@@ -154,4 +154,4 @@ dsh plugin --profile web remove dsh-plugin-chat-only
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 Rachel122twilight
+[MIT](LICENSE) © 2026 Rachel122
