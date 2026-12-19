@@ -14,7 +14,7 @@
     "preset",
     "chat",
     "local-llm",
-    "ollama",
+    "ollama"
   ],
   "repository": {
     "type": "git",
