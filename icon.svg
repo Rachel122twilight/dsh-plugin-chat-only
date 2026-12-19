@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      showgrid="false"
-     inkscape:zoom="3.6875"
-     inkscape:cx="47.728814"
-     inkscape:cy="29.966102"
+     inkscape:zoom="2.6074563"
+     inkscape:cx="37.584523"
+     inkscape:cy="5.5609753"
      inkscape:window-width="1366"
      inkscape:window-height="703"
      inkscape:window-x="0"
@@ -60,30 +60,34 @@
      fill="url(#bg)"
      id="rect9" />
   <path
-     d="m 22,10 h 20 a 9,9 0 0 1 9,9 v 10 a 9,9 0 0 1 -9,9 H 32 L 20,47 V 38 H 18 A 9,9 0 0 1 9,29 V 19 a 9,9 0 0 1 9,-9 z"
+     d="m 22,12 h 20 c 4.970563,0 9,4.029437 9,9 v 10 c 0,4.970563 -4.029437,9 -9,9 L 32.312065,40.211935 20,49.883546 V 40 H 18 C 13.029437,40 9,35.970563 9,31 V 21 c 0,-4.970563 4.029437,-9 9,-9 z"
      fill="#ffffff"
-     id="path11" />
+     id="path11"
+     sodipodi:nodetypes="csssscccssssc" />
   <g
      id="g321"
-     transform="translate(3,-0.2)">
+     transform="translate(3,1.8)">
     <circle
        cx="20"
        cy="24"
        r="2.7"
        fill="#1d4ed8"
-       id="circle13" />
+       id="circle13"
+       style="fill:#2f6eea;fill-opacity:1" />
     <circle
        cx="27"
        cy="24"
        r="2.7"
        fill="#1d4ed8"
-       id="circle15" />
+       id="circle15"
+       style="fill:#2f6eea;fill-opacity:1" />
     <circle
        cx="34"
        cy="24"
        r="2.7"
        fill="#1d4ed8"
-       id="circle17" />
+       id="circle17"
+       style="fill:#2f6eea;fill-opacity:1" />
   </g>
   <circle
      cx="46.5"
@@ -92,7 +96,8 @@
      fill="#ffffff"
      stroke="url(#bg)"
      stroke-width="2.6"
-     id="circle19" />
+     id="circle19"
+     style="stroke-width:4;stroke-dasharray:none" />
   <g
      transform="translate(46.5 44.5) rotate(45)"
      id="g27">
