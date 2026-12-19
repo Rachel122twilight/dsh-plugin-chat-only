@@ -156,4 +156,4 @@ Changes apply to new sessions (Web: start a new session; QQ: `/new`).
 
 ## License
 
-[MIT](LICENSE) © 2026 Rachel122twilight
+[MIT](LICENSE) © 2026 Rachel122
