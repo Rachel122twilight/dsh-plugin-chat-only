@@ -1,0 +1,26 @@
+# dsh-plugin-chat-only — bundle patch
+#
+# Declares one generic agent preset:
+#   chat-only — a persona-only, tool-free chat mode for models that cannot call
+#   tools (e.g. tinyllama) or have a small context window.
+#
+# The preset mounts plugins shipped with DeepSeek Harness, so this bundle
+# declares no runtime dependencies. Install it through DSH's Plugin Manager
+# (install_bundle / `dsh plugin --profile <name> add <path-or-git-spec>`).
+- insert:
+    - id: preset-chat-only
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: chat-only
+        name: 纯聊天（无工具）
+        description: 只保留简短人格提示的无工具聊天模式，适合不支持工具调用或上下文较小的模型。
+        order: 10
+        plugins:
+          - id: no-tools
+            name: 'dsh-plugin-chat-only/runtime'
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: You are a friendly, helpful assistant. Reply in plain text, concisely, in the user's language.
+              complete: true
+              includeRuntimeContext: false

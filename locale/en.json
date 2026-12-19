@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat Only preset",
+    "description": "Adds a generic, tool-free chat-only agent preset for local or small models that cannot call tools or have a small context window."
+  }
+}

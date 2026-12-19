@@ -1,0 +1,48 @@
+{
+  "name": "dsh-plugin-chat-only",
+  "version": "0.1.0",
+  "description": "A generic, tool-free chat-only agent preset for DeepSeek Harness (DSH): a persona-only mode for local or small models that cannot call tools.",
+  "license": "MIT",
+  "type": "module",
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin",
+    "agent-preset",
+    "preset",
+    "chat",
+    "local-llm",
+    "ollama",
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rachel122twilight/dsh-plugin-chat-only.git"
+  },
+  "homepage": "https://github.com/Rachel122twilight/dsh-plugin-chat-only#readme",
+  "bugs": {
+    "url": "https://github.com/Rachel122twilight/dsh-plugin-chat-only/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./runtime": "./runtime.js"
+  },
+  "files": [
+    "index.js",
+    "runtime.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README-ZH.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
